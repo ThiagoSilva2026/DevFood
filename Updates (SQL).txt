@@ -1,0 +1,499 @@
+#Entradas
+
+Bruschetta Tradicional:
+
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1594978583693-8dfdfc93f052?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE id = 1;
+
+Anéis de Cebola:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1630825533852-796a8491c0ec?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Anéis de Cebola';
+
+
+Bolinho de Bacalhau:
+UPDATE pratos 
+SET imagem_url = 'https://www.aquinacozinha.com/wp-content/uploads/2025/04/bolinhos_bacalhau.png' 
+WHERE nome = 'Bolinho de Bacalhau';
+
+
+Coxinha de Frango Gourmet:
+UPDATE pratos 
+SET imagem_url = 'https://images2.holambrense.com.br/wp-content/uploads/2023/06/gord9-1686055973.jpg' 
+WHERE nome = 'Coxinha de Frango Gourmet';
+
+
+Carpaccio de Carne:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1577357573416-3abf4ac6ff9e?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Carpaccio de Carne';
+
+
+Dadinhos de Tapioca:
+UPDATE pratos 
+SET imagem_url = 'https://msabores.com/wp-content/uploads/2025/10/Dadinho-de-Tapioca.webp' 
+WHERE nome = 'Dadinhos de Tapioca';
+
+
+Batata Frita Especial:
+UPDATE pratos 
+SET imagem_url = 'https://www.newbraz.com.br/assets/img/site/receitas/650/MC4wNjE1NzgwMDE3MzQ3NDIwNTg3MjcyNjc4MTQ.jpg?time=1734742058' 
+WHERE nome = 'Batata Frita Especial';
+
+
+Iscas de Peixe Embaladas:
+UPDATE pratos 
+SET imagem_url = 'https://guiadacozinha.com.br/wp-content/uploads/2019/10/isca-de-peixe-ao-molho-55475.jpg' 
+WHERE nome = 'Iscas de Peixe Embaladas';
+
+
+Camarão Alho e Óleo:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1625943555419-56a2cb596640?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Camarão Alho e Óleo';
+
+
+Provolone Desidratado:
+UPDATE pratos 
+SET imagem_url = 'https://p2.trrsf.com/image/fget/cf/942/530/images.terra.com/2023/03/21/chips-de-provolone-2-qhi9s3xnenaa.jpg' 
+WHERE nome = 'Provolone Desidratado';
+
+
+Guacamole com Nachos:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1681394420878-a452451da5a5?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Guacamole com Nachos';
+
+
+Pastéis Sortidos:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1760047536700-0868c9525b0f?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Pastéis Sortidos';
+
+
+Caldo de Feijão:
+UPDATE pratos 
+SET imagem_url = 'https://www.comidaereceitas.com.br/wp-content/uploads/2020/06/Caldo-de-feijao-com-torresmo-freepik.jpg' 
+WHERE nome = 'Caldo de Feijão';
+
+
+Asinhas de Frango Buffalo:
+UPDATE pratos 
+SET imagem_url = 'https://i.redd.it/538j6dshgtsb1.jpg' 
+WHERE nome = 'Asinhas de Frango Buffalo';
+
+Pão de Alho Especial:
+UPDATE pratos 
+SET imagem_url = 'https://static.itdg.com.br/images/640-360/bdf5859e802e5edf6c66d25f4927b2bc/shutterstock-1658158945.jpg' 
+WHERE nome = 'Pão de Alho Especial';
+
+
+Croquete de Carne: 
+UPDATE pratos 
+SET imagem_url = 'https://i.panelinha.com.br/i1/bk-4520-20240322-162202-01-blog-1-01.webp' 
+WHERE nome = 'Croquete de Carne';
+
+
+Salada Caprese Simple:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1708980108318-4b843e243080?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Salada Caprese Simple';
+
+
+Ceviche Clássico:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1654018334224-4887d9e85ffe?q=80&w=860&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Ceviche Clássico';
+
+
+Espetinho de Queijo Coalho:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1705276917446-883ead1c0196?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Espetinho de Queijo Coalho';
+
+
+Mini Quiche de Alho Poró:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1620307219572-dc740c2f6479?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Mini Quiche de Alho Poró';
+
+
+#Pratos Principais
+
+Filé Mignon ao Molho Madeira:
+UPDATE pratos 
+SET imagem_url = 'https://vocegastro.com.br/app/uploads/2021/04/file-ao-molho-madeira.jpg' 
+WHERE nome = 'Filé Mignon ao Molho Madeira';
+
+
+Fettuccine Alfredo:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1645112411341-6c4fd023714a?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Fettuccine Alfredo';
+
+
+Risoto de Cogumelos:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1719726774573-3c01a65da205?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Risoto de Cogumelos';
+
+
+Salmão Grelhado:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1707576517985-a2e912cca325?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Salmão Grelhado';
+
+
+Burguer DevFood:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?q=80&w=815&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Burguer DevFood';
+
+
+Strogonoff de Frango:
+UPDATE pratos 
+SET imagem_url = 'https://static.itdg.com.br/images/640-400/7e781068a839f15cdf1c85f18b3ea9d6/332854-original-1-1-.jpg' 
+WHERE nome = 'Strogonoff de Frango';
+
+
+Feijoada Completa:
+UPDATE pratos 
+SET imagem_url = 'https://www.dicasedicas.com.br/_next/image?url=https%3A%2F%2Fd135llbe2j366l.cloudfront.net%2Fcompressed%2Ffeijoada-completa-para-12-pessoas-google.webp&w=828&q=50' 
+WHERE nome = 'Feijoada Completa';
+
+
+Lasanha à Bolonhesa:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1709429790175-b02bb1b19207?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Lasanha à Bolonhesa';
+
+
+Nhoque ao Sugo:
+UPDATE pratos 
+SET imagem_url = 'https://i.panelinha.com.br/i1/bk-4987-nhoque-de-grao-de-bico-com-molho-de-tomate-fresco.webp' 
+WHERE nome = 'Nhoque ao Sugo';
+
+
+Polpetone Recheado:
+UPDATE pratos 
+SET imagem_url = 'https://guiadacozinha.com.br/wp-content/uploads/2019/11/almondega-recheada-queijo-bacon.jpg' 
+WHERE nome = 'Polpetone Recheado';
+
+
+Parmegiana de Carne:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1628937535588-aceaad718fd4?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Parmegiana de Carne';
+
+
+Bife a Cavalo:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1776286952319-53e7320e0cd0?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Bife a Cavalo';
+
+
+Frango Grelhado Fit:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' 
+WHERE nome = 'Frango Grelhado Fit';
+
+
+Costelinha Barbecue:
+UPDATE pratos 
+SET imagem_url = 'https://images.unsplash.com/photo-1544025162-d76694265947?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Q29zdGVsaW5oYSUyMEJhcmJlY3VlJTNBfGVufDB8fDB8fHww' 
+WHERE nome = 'Costelinha Barbecue';
+
+
+Baião de Dois:
+UPDATE pratos 
+SET imagem_url = 'https://www.receitasnestle.com.br/sites/default/files/styles/recipe_detail_desktop_new/public/srh_recipes/2be8a3a37512a1f02ba5499941954021.jpeg?itok=cUPDTY9i' 
+WHERE nome = 'Baião de Dois';
+
+
+Escondidinho de Carne Seca:
+UPDATE pratos 
+SET imagem_url = 'https://s2-receitas.glbimg.com/GKqtyuws30KehmkY7fYokplCtPY=/0x0:400x330/984x0/smart/filters:strip_icc()/s.glbimg.com/po/rc/media/2012/06/13/15/22/57/363/escondidinho.jpg' 
+WHERE nome = 'Escondidinho de Carne Seca';
+
+
+Moqueca de Peixe:
+UPDATE pratos 
+SET imagem_url = 'https://i.panelinha.com.br/i1/bk-8719-formato-blog-0001s-0003-curves-1.webp' 
+WHERE nome = 'Moqueca de Peixe';
+
+
+Yakissoba de Carne:
+UPDATE pratos 
+SET imagem_url = 'https://www.receiteria.com.br/wp-content/uploads/yakisoba-tradicional-de-carne.jpeg' 
+WHERE nome = 'Yakissoba de Carne';
+
+
+Gnocchi de Mandioquinha:
+UPDATE pratos 
+SET imagem_url = 'https://resize.casapino.com.br/?u=https://cms-bomgourmet.s3.amazonaws.com/bomgourmet/2016/12/201612/gnocchi-la-varenne-b9c1e480.jpg&w=661' 
+WHERE nome = 'Gnocchi de Mandioquinha';
+
+
+Salada Ceasar com Frango:
+UPDATE pratos 
+SET imagem_url = 'https://chefcristinahaaland.com.br/wp-content/uploads/2020/12/chefcristinahaaland-Salada-Caesar-com-frango.jpg' 
+WHERE nome = 'Salada Ceasar com Frango';
+
+
+#Bebidas
+
+Refrigerante Lata:
+UPDATE pratos 
+SET imagem_url = 'https://cdn.neemo.com.br/uploads/item/photo/3068/Sem_t_tulo.jpg' 
+WHERE nome = 'Refrigerante Lata';
+
+
+Água Mineral com Gás:
+UPDATE pratos 
+SET imagem_url = 'https://img.kalunga.com.br/fotosdeprodutos/996946z.jpg' 
+WHERE nome = 'Água Mineral com Gás';
+
+
+
+Soda Italiana de Maçã Verde:
+UPDATE pratos 
+SET imagem_url = 'https://static.itdg.com.br/images/640-400/82f50d997973016f7acd853e013e4211/134494-original.jpg' 
+WHERE nome = 'Soda Italiana de Maçã Verde';
+
+
+Chá Gelado de Limão:
+UPDATE pratos 
+SET imagem_url = 'https://receitacerta.blog.br/wp-content/uploads/2024/01/cha-gelado.jpg' 
+WHERE nome = 'Chá Gelado de Limão';
+
+
+Cerveja Artesanal IPA:
+UPDATE pratos 
+SET imagem_url = 'https://kremercervejaria.com.br/blog/wp-content/uploads/2022/01/cerveja-ipa-india-pale-ale-caracteristicas.jpg' 
+WHERE nome = 'Cerveja Artesanal IPA';
+
+
+Água Mineral Sem Gás:
+UPDATE pratos 
+SET imagem_url = 'https://zaffari.vtexassets.com/arquivos/ids/269198-800-450?v=638743648149200000&width=800&height=450&aspect=true' 
+WHERE nome = 'Água Mineral Sem Gás';
+
+
+Suco de Maracujá:
+UPDATE pratos 
+SET imagem_url = 'https://www.examinaregv.com.br/images_noticia/20190527080335.jpg' 
+WHERE nome = 'Suco de Maracujá';
+
+
+Suco de Morango com Leite:
+UPDATE pratos 
+SET imagem_url = 'https://receitadaboa.com.br/wp-content/uploads/2024/11/suco-de-morango-com-leite.jpg' 
+WHERE nome = 'Suco de Morango com Leite';
+
+
+Limonada Suíça:
+UPDATE pratos 
+SET imagem_url = 'https://santareceita.com.br/wp-content/uploads/2026/03/receita-de-limonada-suica-cremosa-500x375.png' 
+WHERE nome = 'Limonada Suíça';
+
+
+Suco de Abacaxi com Hortelã:
+UPDATE pratos 
+SET imagem_url = 'https://receitadaboa.com.br/wp-content/uploads/2024/08/suco-de-abacaxi-com-hortela.jpg' 
+WHERE nome = 'Suco de Abacaxi com Hortelã';
+
+
+Refrigerante 2 Litros:
+UPDATE pratos 
+SET 
+    imagem_url = 'https://static.wixstatic.com/media/11cb05_76b558a204bd434cb73394f1dcf240b1~mv2.png/v1/fit/w_500,h_500,q_90/file.png',
+    descricao = 'Garrafa de 2 Litros ideal para compartilhar. Escolha o seu sabor preferido: Coca-Cola, Coca-Cola Zero, Guaraná Antarctica, Fanta Laranja ou Sprite.'
+WHERE nome = 'Refrigerante 2 Litros';
+
+
+Cerveja Pilsen Lata:
+UPDATE pratos 
+SET imagem_url = 'https://s3-sa-east-1.amazonaws.com/rocky-2790b1b55c6f835a3de8629458121a7f/6a6c49bff8c6accd9fc587029190783d.png' 
+WHERE nome = 'Cerveja Pilsen Lata';
+
+
+Milkshake de Ovomaltine:
+UPDATE pratos 
+SET imagem_url = 'https://www.receiteria.com.br/wp-content/uploads/milk-shake-de-chocolate-com-ovomaltine.jpg' 
+WHERE nome = 'Milkshake de Ovomaltine';
+
+
+Água de Coco:
+UPDATE pratos 
+SET imagem_url = 'https://s2-oglobo.glbimg.com/kTW7ksAOOp2yEb_OMcruLpQSzFY=/0x0:1200x800/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2023/d/D/adBPaIRxiBmxaBkvuMZg/95257047.jpg' 
+WHERE nome = 'Água de Coco';
+
+
+Café Expresso:
+UPDATE pratos 
+SET imagem_url = 'https://img.magnific.com/fotos-gratis/xicara-de-cafe-na-mesa-em-fundo-cinza_1220-7312.jpg?semt=ais_hybrid&w=740&q=80' 
+WHERE nome = 'Café Expresso';
+
+
+Capuccino Italiano:
+UPDATE pratos 
+SET imagem_url = 'https://italica.com.br/wp-content/uploads/2023/11/Capuccino-italiano-1024x684.jpg' 
+WHERE nome = 'Capuccino Italiano';
+
+
+Energy Drink:
+UPDATE pratos 
+SET imagem_url = 'https://a-static.mlcdn.com.br/800x600/bebida-energetica-red-bull-energy-drink-edition-sugarfree-maracuja-e-melao-zero-acucar-250ml-4-unidades/magazineluiza/240052500/889201b15a910d544a3813176af5d2f8.jpg' 
+WHERE nome = 'Energy Drink';
+
+
+Chá Verde com Gengibre:
+UPDATE pratos 
+SET imagem_url = 'https://www.fairtrade.es/wp-content/uploads/2022/04/RECETA-TE-VERDE-JUNIO-300x225.jpg' 
+WHERE nome = 'Chá Verde com Gengibre';
+
+Coquetel de Frutas Sem Álcool:
+UPDATE pratos 
+SET imagem_url = 'https://i.pinimg.com/736x/6c/1c/1f/6c1c1fd4382d3088f0bb88a90d36db77.jpg' 
+WHERE nome = 'Coquetel de Frutas Sem Álcool';
+
+
+Vinho Tinto Taça:
+UPDATE pratos 
+SET nome = 'Suco de Uva Integral', 
+    descricao = 'Copo de 400ml de suco de uva 100% integral e gelado.' 
+WHERE nome = 'Vinho Tinto Taça';
+
+UPDATE pratos 
+SET imagem_url = 'https://www.sucodeuvapuro.com.br/wp-content/uploads/2020/05/suco-de-uva.jpg',
+    preco = 11.00
+WHERE nome = 'Suco de Uva Integral';
+
+
+#Sobremesas
+
+Brownie com Sorvete:
+UPDATE pratos 
+SET imagem_url = 'https://f.i.uol.com.br/folha/comida/images/12265607.jpeg' 
+WHERE nome = 'Brownie com Sorvete';
+
+
+Pudim de Leite Condensado:
+UPDATE pratos 
+SET imagem_url = 'https://panelinhagrill.com.br/wp-content/uploads/2025/05/Aprenda-a-Fazer-o-Pudim-de-Leite-Condensado-Mais-Famoso-da-Internet.webp' 
+WHERE nome = 'Pudim de Leite Condensado';
+
+
+Cheesecake de Frutas Vermelhas:
+UPDATE pratos 
+SET imagem_url = 'https://s2-receitas.glbimg.com/54KiQVGas8DCIiwYqclaakNc1O4=/0x0:1366x768/600x0/smart/filters:gifv():strip_icc()/i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2025/3/r/h8urvgQPO8vv1nWSPy3A/cheesecake-de-frutas-vermelhas.jpg' 
+WHERE nome = 'Cheesecake de Frutas Vermelhas';
+
+
+Mousse de Maracujá:
+UPDATE pratos 
+SET imagem_url = 'https://www.receitasnestle.com.br/sites/default/files/srh_recipes/9bc674e5ef07eb7275fb0cd330ea6d5b.png' 
+WHERE nome = 'Mousse de Maracujá';
+
+
+Torta de Limão:
+UPDATE pratos 
+SET imagem_url = 'https://www.receitasnestle.com.br/sites/default/files/srh_recipes/1d22d96039f98608bc9338debb1b4579.jpg' 
+WHERE nome = 'Torta de Limão';
+
+
+Grand Gateau:
+UPDATE pratos 
+SET imagem_url = 'https://receitasmais.com.br/wp-content/uploads/2015/09/Grand-Gateau.jpg' 
+WHERE nome = 'Grand Gateau';
+
+
+Banoffee Pie:
+UPDATE pratos 
+SET imagem_url = 'https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/banoffeepiewithpecan_86926_16x9.jpg' 
+WHERE nome = 'Banoffee Pie';
+
+
+Brigadeiro Gourmet Grand:
+UPDATE pratos 
+SET imagem_url = 'https://img.magnific.com/fotos-gratis/trufa-de-chocolate-caseira-em-um-prato-com-fundo-desfocado_123827-21955.jpg?semt=ais_hybrid&w=740&q=80' 
+WHERE nome = 'Brigadeiro Gourmet Grand';
+
+
+Quindim Tradicional:
+UPDATE pratos 
+SET imagem_url = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLd11jmZKmSieQf-96KBGi1FOAnOqsU6ilag&s' 
+WHERE nome = 'Quindim Tradicional';
+
+
+Salada de Frutas Especial:
+UPDATE pratos 
+SET imagem_url = 'https://www.receitasnestle.com.br/sites/default/files/srh_recipes/6d095c02a568b053940d03519bc54216.jpg' 
+WHERE nome = 'Salada de Frutas Especial';
+
+
+Sorvete de Creme Bola:
+UPDATE pratos 
+SET nome = 'Petit Gâteau Clássico',
+    descricao = 'Bolinho quente de chocolate com recheio cremoso, acompanhado de sorvete de creme e calda.',
+    imagem_url = 'https://anamariabrogui.com.br/assets/uploads/receitas/fotos/usuario-2459-5eb7034a162dde7de9e7d5ff55f7b084.jpg'
+WHERE nome = 'Sorvete de Creme Bola';
+
+
+Tiramisù Clássico:
+UPDATE pratos 
+SET imagem_url = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEdFw_iKkd5LH6mNlFxbP33k1v-wj1M11kGA&s' 
+WHERE nome = 'Tiramisù Clássico';
+
+
+Churros de Doce de Leite:
+UPDATE pratos 
+SET imagem_url = 'https://cdn0.tudoreceitas.com/pt/posts/0/1/2/churros_de_doce_de_leite_6210_600.jpg' 
+WHERE nome = 'Churros de Doce de Leite';
+
+
+Pavê de Chocolate:
+UPDATE pratos 
+SET imagem_url = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKttJ34HsI0CZRhtb0Dhvh9iNAFXpCOBJEKQ&s' 
+WHERE nome = 'Pavê de Chocolate';
+
+
+Creme Brûlée:
+UPDATE pratos 
+SET imagem_url = 'https://images.ctfassets.net/0e6jqcgsrcye/62OJQvaJA13PpKPJ1mZhxn/209e857d430da9a21d8dd816f7f8c280/cremebrulee_thumbnail.jpg' 
+WHERE nome = 'Creme Brûlée';
+
+
+Taça de Morango com Chantilly:
+UPDATE pratos 
+SET imagem_url = 'https://minhasreceitinhas.com.br/wp-content/uploads/2022/03/receita-de-bolo-de-taca-com-morangos-1200x893.jpeg' 
+WHERE nome = 'Taça de Morango com Chantilly';
+
+
+Rocambole de Doce de Leite:
+UPDATE pratos 
+SET imagem_url = 'https://www.receitasnestle.com.br/sites/default/files/srh_recipes/c390f7572db6774bd6b3134580c7ea27.jpg' 
+WHERE nome = 'Rocambole de Doce de Leite';
+
+
+Torta Holandesa:
+UPDATE pratos 
+SET imagem_url = 'https://cozinhadiaria.com/wp-content/uploads/2026/03/torta-holandesa-de-travessa-fatia-1360x765.png' 
+WHERE nome = 'Torta Holandesa';
+
+Romeu e Julieta:
+UPDATE pratos 
+SET imagem_url = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT13Q7PsfuHvU36yvKE2WF6kl1NsYggTkqJrFdi_9_txw&s=10' 
+WHERE nome = 'Romeu e Julieta na Taça';
+
+
+
+Pastelitos de Cajeta:
+UPDATE pratos 
+SET imagem_url = 'https://comedera.com/wp-content/uploads/sites/9/2022/07/empanadas-de-cajeta.jpeg' 
+WHERE nome = 'Pastelitos de Cajeta';
+
+
+
+

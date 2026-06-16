@@ -1,0 +1,64 @@
+CREATE TABLE usuarios (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    senha VARCHAR(255) NOT NULL,
+    criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE categorias (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(50) NOT NULL
+);
+
+INSERT INTO categorias (nome) VALUES ('Entradas'), ('Pratos'), ('Bebidas'), ('Sobremesas');
+
+CREATE TABLE pratos (
+    id SERIAL PRIMARY KEY,
+	categoria_id int,
+    nome VARCHAR(100) NOT NULL,
+    descricao TEXT,
+    preco DECIMAL(10, 2) NOT NULL,
+    imagem_url VARCHAR(255),
+    foreign key (categoria_id) REFERENCES categorias(id)
+);
+
+CREATE TABLE pedidos (
+    id SERIAL PRIMARY KEY,
+	usuario_id int NOT NULL,
+    status VARCHAR(20) DEFAULT 'Pendente',
+    total DECIMAL(10, 2) NOT NULL,
+    foreign key (usuario_id)  REFERENCES usuarios(id),
+    criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+ALTER TABLE pedidos ADD COLUMN forma_pagamento VARCHAR(50) DEFAULT 'Não informada';
+
+CREATE TABLE itens_pedido (
+    id SERIAL PRIMARY KEY,
+	pedido_id int not null,
+	prato_id int not null,
+    quantidade INT NOT NULl,
+    preco_unitario DECIMAL(10, 2) NOT NULL,
+    foreign key(pedido_id) REFERENCES pedidos(id),
+    foreign key(prato_id)  REFERENCES pratos(id)
+);
+
+CREATE TABLE avaliacoes (
+    id SERIAL PRIMARY KEY,
+    usuario_id INT NOT NULL,
+    prato_id INT NOT NULL,
+    nota INT NOT NULL CHECK (nota >= 1 AND nota <= 5),
+    comentario TEXT,
+    criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(id),
+    FOREIGN KEY (prato_id) REFERENCES pratos(id)
+);
+
+ALTER TABLE itens_pedido 
+DROP CONSTRAINT IF EXISTS itens_pedido_pedido_id_fkey;
+
+
+ALTER TABLE itens_pedido 
+ADD CONSTRAINT itens_pedido_pedido_id_fkey 
+FOREIGN KEY (pedido_id) REFERENCES pedidos(id) ON DELETE CASCADE;
